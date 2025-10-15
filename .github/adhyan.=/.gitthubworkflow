@@ -1,0 +1,14 @@
+id: b0cf3a08-b1f2-427e-9a7d-920d7b6f4cf2
+pipeline_type: WORKSPACE
+name: Silver_to_gold
+libraries:
+  - glob:
+      include: /Workspace/Users/adhyanmishra19@gmail.com/AD_01/transformations/GOLD_MAIN.PY
+schema: default
+continuous: false
+development: false
+photon: true
+channel: CURRENT
+catalog: workspace
+serverless: true
+root_path: /Workspace/Users/adhyanmishra19@gmail.com/AD_01/transformations
